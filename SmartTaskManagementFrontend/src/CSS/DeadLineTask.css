@@ -1,0 +1,42 @@
+.deadline-container{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.08);
+  width:320px;
+}
+
+.deadline-title{
+  font-size:18px;
+  margin-bottom:15px;
+  color:#333;
+}
+
+.deadline-card{
+  background:#f9fafc;
+  border-radius:8px;
+  padding:12px;
+  margin-bottom:10px;
+  border-left:4px solid #f59e0b;
+}
+
+.deadline-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.deadline-header h4{
+  font-size:14px;
+}
+
+.deadline-date{
+  font-size:13px;
+  color:#555;
+  margin-top:5px;
+}
+
+.no-deadlines{
+  font-size:14px;
+  color:#777;
+}
